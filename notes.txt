@@ -5,7 +5,8 @@ Repository: TRPO-Lab1
 
 
 
-Setup: initial
+Setup: initialize a local repository
+Stage changes before committing.
 
 
 
