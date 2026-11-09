@@ -24,7 +24,7 @@ Maintenance: review the journal before merging.
 
 
 
-Guide: initial
+Guide: reapply changes on the new base.
 
 
 
