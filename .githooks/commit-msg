@@ -1,0 +1,17 @@
+#!/bin/sh
+export LC_ALL=C.UTF-8
+git stripspace --strip-comments < "$1" | awk '
+function reject(message) { print message > "/dev/stderr"; exit 1 }
+NR == 1 {
+    if (length($0) > 50 || $0 ~ /^[[:space:]]/) {
+        reject("Subject must contain at most 50 characters and start without indentation.")
+    }
+}
+NR == 2 && length($0) != 0 {
+    reject("Insert a blank line before the body.")
+}
+NR >= 3 && length($0) > 72 {
+    reject("Body lines must be no longer than 72 characters.")
+}
+END { if (NR == 0) reject("The commit message is empty.") }
+'
