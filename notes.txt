@@ -12,7 +12,7 @@ Stage changes before committing.
 
 
 
-Notes: initial
+Notes: keep examples in a separate branch.
 
 
 
