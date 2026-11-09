@@ -1,0 +1,32 @@
+Git learning journal
+Repository: TRPO-Lab1
+
+
+
+
+
+Setup: initial
+
+
+
+
+
+Notes: initial
+
+
+
+
+
+Maintenance: initial
+
+
+
+
+
+Guide: initial
+
+
+
+
+
+Quality: initial
