@@ -1,5 +1,4 @@
 Git learning journal
-Scope: practical Git commands.
 Repository: TRPO-Lab1
 
 
