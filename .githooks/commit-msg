@@ -1,0 +1,13 @@
+#!/bin/sh
+awk '
+  /^#/ { next }
+  !subject && /^[[:space:]]*$/ { next }
+  !subject { subject = 1 }
+  length($0) > 72 || /^[[:space:]]+[^[:space:]]/ { bad = 1 }
+  END {
+    if (!subject || bad) {
+      print "Commit message: use up to 72 characters per line and no leading indent." > "/dev/stderr"
+      exit 1
+    }
+  }
+' "$1"
