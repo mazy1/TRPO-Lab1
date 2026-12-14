@@ -5,5 +5,5 @@ Work: add notes on the feature branch
 
 Review: verify history on master
 
-Record each Git operation.
+Record every Git operation and its result.
 Use separate branches for experiments.
