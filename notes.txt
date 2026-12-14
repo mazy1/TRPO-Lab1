@@ -4,3 +4,6 @@ Owner: Nazar Galkin
 Work: pending
 
 Review: pending
+
+Record each Git operation.
+Use separate branches for experiments.
