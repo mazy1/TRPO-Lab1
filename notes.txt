@@ -1,4 +1,5 @@
 Project: TRPO Lab 1
+Scope: branch and commit operations
 Owner: Nazar Galkin
 
 Work: add notes on the feature branch
