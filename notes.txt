@@ -3,7 +3,7 @@ Owner: Nazar Galkin
 
 Work: pending
 
-Review: pending
+Review: verify history on master
 
 Record each Git operation.
 Use separate branches for experiments.
